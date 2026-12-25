@@ -1,0 +1,25 @@
+{
+  "name": "ブルーリフレクション帝 期待値算出ツール",
+  "short_name": "ブルリフ帝 期待値",
+  "description": "ブルーリフレクション帝 ブルーリフレクション帝 期待値算出ツール",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a3a58",
+  "theme_color": "#0a3a58",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
